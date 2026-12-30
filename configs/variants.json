@@ -1,0 +1,18 @@
+{
+  "duobeat":        {},
+  "one_bilstm":     {"lstm_layers": 1},
+  "no_bilstm":      {"lstm_layers": 0},
+  "coarse_steps":   {"strides": [4, 4]},
+  "deep_encoder":   {"encoder": "deep", "lstm": 256},
+  "no_encoders":    {"wave": false},
+  "ppg_only":       {"imu": false, "coh": false},
+  "movement_only":  {"ppg": false, "coh": false},
+  "encoders_only":  {"spec": false},
+  "no_coherence":   {"coh": false},
+  "no_tracker":     {"filter": false},
+  "no_simulated_movement": {"p_artifact": 0.0},
+  "no_wildppg":     {"w_wildppg": 0.0},
+  "only_dalia":     {"steps": 4000, "w_wildppg": 0.0, "w_galaxy": 0.0, "w_galaxy_e4": 0.0, "w_ieee_train": 0.0},
+  "only_galaxy":    {"steps": 4000, "w_wildppg": 0.0, "w_dalia": 0.0, "w_ieee_train": 0.0},
+  "only_spc":       {"steps": 4000, "w_wildppg": 0.0, "w_dalia": 0.0, "w_galaxy": 0.0, "w_galaxy_e4": 0.0}
+}

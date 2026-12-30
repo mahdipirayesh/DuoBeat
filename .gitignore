@@ -1,0 +1,13 @@
+# raw data, prepared recordings, your own runs
+/data/*
+!/data/galaxyppg_reference
+!/data/README.md
+/cache/
+/runs/
+/logs/
+__pycache__/
+*.egg-info/
+.pytest_cache/
+.venv/
+build/
+dist/

@@ -1,0 +1,18 @@
+cff-version: 1.2.0
+message: "If you use this software or the trained networks, please cite it as below."
+type: software
+title: "DuoBeat: heart rate from wrist PPG and movement with a calibrated confidence"
+version: 1.0.0
+license: MIT
+repository-code: "https://github.com/mahdipirayesh/DuoBeat"
+authors:
+  - family-names: "Pirayesh Shirazi Nejad"
+    given-names: "Mahdi"
+keywords:
+  - photoplethysmography
+  - heart rate
+  - wearable sensors
+  - motion artifacts
+  - recurrent neural networks
+  - uncertainty
+  - selective prediction

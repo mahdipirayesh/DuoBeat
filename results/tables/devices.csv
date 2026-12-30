@@ -1,0 +1,4 @@
+device,dataset,people,delay_s,device_mae,device_mae_sd,duobeat_mae,duobeat_mae_sd,better_for
+Empatica E4,dalia,15,40,7.18429,3.00863,1.43533,0.31540,15
+Empatica E4,galaxy_e4,23,42,5.54428,1.80239,0.92080,0.36638,23
+Galaxy Watch 5,galaxy,21,7,2.02415,0.72811,0.82379,0.42400,21

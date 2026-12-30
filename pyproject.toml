@@ -1,0 +1,28 @@
+[build-system]
+requires = ["setuptools>=68"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "duobeat"
+version = "1.0.0"
+description = "Heart rate from wrist PPG and movement with a calibrated confidence"
+readme = "README.md"
+requires-python = ">=3.10"
+license = { text = "MIT (code), CC BY-NC-SA 4.0 (trained networks)" }
+authors = [{ name = "Mahdi Pirayesh Shirazi Nejad" }]
+dependencies = ["numpy>=1.24", "scipy>=1.10", "pandas>=2.0", "torch>=2.2"]
+
+[project.optional-dependencies]
+dev = ["matplotlib>=3.8", "pytest>=7"]
+
+[project.urls]
+Homepage = "https://github.com/mahdipirayesh/DuoBeat"
+
+[tool.setuptools.packages.find]
+where = ["src"]
+
+[tool.setuptools.package-data]
+duobeat = ["weights/*.pt"]
+
+[tool.pytest.ini_options]
+testpaths = ["tests"]
